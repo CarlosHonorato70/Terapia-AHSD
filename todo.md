@@ -12,3 +12,6 @@
 - [ ] Formulário de contato
 - [x] Responsividade mobile
 - [ ] Otimização SEO
+- [x] Integrar dados de contato (telefone, email, CRP)
+- [x] Integrar sistema de agendamento online (Calendly)
+- [x] Links diretos para WhatsApp e email

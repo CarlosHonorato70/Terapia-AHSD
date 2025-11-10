@@ -39,13 +39,17 @@ export default function Home() {
               Você sente demais, pensa demais e nunca se encaixou? Você não está sozinho. Oferecemos terapia especializada para adultos superdotados, baseada em uma abordagem integrativa que compreende a intensidade e a complexidade da sua mente.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-teal-600 hover:bg-teal-700 text-white">
-                Agendar Consulta Inicial
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="border-slate-300">
-                Saiba Mais
-              </Button>
+              <a href="https://calendly.com" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="bg-teal-600 hover:bg-teal-700 text-white">
+                  Agendar Consulta Inicial
+                  <ArrowRight className="ml-2 w-4 h-4" />
+                </Button>
+              </a>
+              <a href="https://wa.me/5561982328825?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" variant="outline" className="border-slate-300">
+                  Conversar no WhatsApp
+                </Button>
+              </a>
             </div>
           </div>
         </div>
@@ -251,13 +255,17 @@ export default function Home() {
               Agende uma consulta inicial para discutir como podemos ajudá-lo a viver plenamente sua superdotação.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-white text-teal-600 hover:bg-slate-100">
-                Agendar Consulta
-              </Button>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                <MessageCircle className="mr-2 w-4 h-4" />
-                Enviar Mensagem
-              </Button>
+              <a href="https://calendly.com" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="bg-white text-teal-600 hover:bg-slate-100">
+                  Agendar Consulta
+                </Button>
+              </a>
+              <a href="https://wa.me/5561982328825?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                  <MessageCircle className="mr-2 w-4 h-4" />
+                  Enviar Mensagem
+                </Button>
+              </a>
             </div>
           </div>
         </div>
@@ -282,8 +290,9 @@ export default function Home() {
               </div>
               <div>
                 <h4 className="font-bold text-white mb-4">Contato</h4>
-                <p className="text-sm">Email: contato@ahsdterapia.com</p>
-                <p className="text-sm">Telefone: (XX) XXXXX-XXXX</p>
+                <p className="text-sm">Email: <a href="mailto:psicarloshonorato@gmail.com" className="hover:text-white transition">psicarloshonorato@gmail.com</a></p>
+                <p className="text-sm">Telefone: <a href="https://wa.me/5561982328825" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(61) 98232-8825</a></p>
+                <p className="text-sm">CRP: 01/27548</p>
               </div>
             </div>
             <div className="border-t border-slate-700 pt-8 text-center text-sm">
