@@ -133,22 +133,22 @@ export default function Home() {
             
             {/* VIP */}
             <div className="bg-white rounded-xl border border-slate-200 p-10 mb-8 shadow-sm">
-              <h3 className="text-2xl font-bold text-teal-600 mb-6">VIP: Validação, Integração e Potencialização</h3>
+              <h3 className="text-2xl font-bold text-teal-600 mb-6">VIP: Vínculo, Imagem e Palavra</h3>
               <p className="text-slate-700 mb-4 leading-relaxed">
                 A abordagem VIP é o pilar central de nosso trabalho com adultos superdotados. Ela se baseia em três elementos fundamentais que trabalham juntos para promover transformação e bem-estar.
               </p>
               <div className="space-y-4 text-slate-700">
                 <div>
-                  <h4 className="font-bold text-teal-600 mb-2">Validação</h4>
-                  <p>Reconhecemos e validamos sua experiência única como superdotado. Sua intensidade emocional, seu pensamento complexo e sua dificuldade de encaixe social não são deficiências, mas características inerentes à sua natureza. Essa validação é o primeiro passo para a autoaceitação e a mudança.</p>
+                  <h4 className="font-bold text-teal-600 mb-2">Vínculo</h4>
+                  <p>Estabelecemos uma relação terapêutica sólida e segura. O vínculo é a base para que você se sinta compreendido, validado e apoiado em sua jornada. Através de um relacionamento autêntico e empatético, criamos o espaço necessário para exploração profunda e mudança significativa.</p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-teal-600 mb-2">Integração</h4>
-                  <p>Trabalhamos para integrar as diferentes partes de si mesmo: sua mente brilhante, seu coração profundo e seu corpo. A integração significa desenvolver uma relação harmoniosa entre cognição, emoção e corpo, permitindo que você funcione como um todo coeso.</p>
+                  <h4 className="font-bold text-teal-600 mb-2">Imagem</h4>
+                  <p>Trabalhamos com as imagens mentais e emocionais que você carrega sobre si mesmo. Frequentemente, adultos superdotados carregam imagens negativas ou conflituosas de si mesmos. Através da terapia, ajudamos a reconstruir uma imagem mais integrada, compassiva e realista de quem você é.</p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-teal-600 mb-2">Potencialização</h4>
-                  <p>Ajudamos você a canalizar suas habilidades excepcionais de forma produtiva e significativa. Não se trata apenas de resolver problemas, mas de descobrir como sua superdotação pode ser uma fonte de criação, contribuição e realização pessoal.</p>
+                  <h4 className="font-bold text-teal-600 mb-2">Palavra</h4>
+                  <p>A palavra é o instrumento principal de transformação. Através da fala, da narração e do diálogo, você consegue dar sentido à sua experiência, integrar traumas e ressignificar sua história. A palavra nos permite nomear o inefável e transformar o sofrimento em compreensão.</p>
                 </div>
               </div>
             </div>
@@ -171,7 +171,7 @@ export default function Home() {
             <div className="bg-gradient-to-r from-teal-50 to-blue-50 rounded-xl p-8 border border-teal-200 mb-12">
               <h3 className="text-2xl font-bold text-slate-900 mb-4">Como VIP e TEC Trabalham Juntas</h3>
               <p className="text-slate-700 leading-relaxed">
-                A VIP fornece o framework (validação, integração, potencialização), enquanto a TEC fornece os mecanismos neurocientíficos para alcançar esses objetivos. Juntas, elas criam uma abordagem poderosa e completa que honra tanto a sua experiência emocional quanto a realidade biológica do seu cérebro.
+                A VIP fornece o framework relacional (vínculo, imagem, palavra), enquanto a TEC fornece os mecanismos neurocientíficos para compreender e regular as emoções. Juntas, elas criam uma abordagem poderosa e completa que honra tanto a sua experiência emocional quanto a realidade biológica do seu cérebro.
               </p>
             </div>
 
@@ -194,10 +194,10 @@ export default function Home() {
               
               <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
                 <div className="w-12 h-12 rounded-lg bg-teal-100 flex items-center justify-center mb-4">
-                  <span className="text-2xl">🎯</span>
+                  <span className="text-2xl">💬</span>
                 </div>
-                <h4 className="font-bold text-slate-900 mb-3">Potencialização Integral</h4>
-                <p className="text-slate-600 text-sm">Ferramentas concretas para gerenciar sobrecarga e otimizar seu potencial através da VIP.</p>
+                <h4 className="font-bold text-slate-900 mb-3">Palavra e Narrativa</h4>
+                <p className="text-slate-600 text-sm">Transformamos sua história através da palavra, ressignificando experiências e criando novos sentidos.</p>
               </Card>
             </div>
           </div>
