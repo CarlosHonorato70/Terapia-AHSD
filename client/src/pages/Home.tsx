@@ -46,7 +46,7 @@ export default function Home() {
                   <ArrowRight className="ml-2 w-4 h-4" />
                 </Button>
               </a>
-              <a href="https://wa.me/5561982328825?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5561981789911?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" variant="outline" className="border-slate-300">
                   Conversar no WhatsApp
                 </Button>
@@ -292,7 +292,7 @@ export default function Home() {
                   Agendar Consulta
                 </Button>
               </a>
-              <a href="https://wa.me/5561982328825?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/5561981789911?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
                   <MessageCircle className="mr-2 w-4 h-4" />
                   Enviar Mensagem
@@ -323,7 +323,7 @@ export default function Home() {
               <div>
                 <h4 className="font-bold text-white mb-4">Contato</h4>
                 <p className="text-sm">Email: <a href="mailto:psicarloshonorato@gmail.com" className="hover:text-white transition">psicarloshonorato@gmail.com</a></p>
-                <p className="text-sm">Telefone: <a href="https://wa.me/5561982328825" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(61) 98232-8825</a></p>
+                <p className="text-sm">Telefone: <a href="https://wa.me/5561981789911" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(61) 98178-9911</a></p>
                 <p className="text-sm">CRP: 01/27548</p>
               </div>
             </div>

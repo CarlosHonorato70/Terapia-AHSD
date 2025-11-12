@@ -184,7 +184,7 @@ export default function BlogArticle() {
               <div>
                 <h4 className="font-bold text-white mb-4">Contato</h4>
                 <p className="text-sm">Email: <a href="mailto:psicarloshonorato@gmail.com" className="hover:text-white transition">psicarloshonorato@gmail.com</a></p>
-                <p className="text-sm">Telefone: <a href="https://wa.me/5561982328825" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(61) 98232-8825</a></p>
+                <p className="text-sm">Telefone: <a href="https://wa.me/5561981789911" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">(61) 98178-9911</a></p>
                 <p className="text-sm">CRP: 01/27548</p>
               </div>
             </div>
