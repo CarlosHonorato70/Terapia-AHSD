@@ -15,3 +15,7 @@
 - [x] Integrar dados de contato (telefone, email, CRP)
 - [x] Integrar sistema de agendamento online (Calendly)
 - [x] Links diretos para WhatsApp e email
+- [x] Atualizar seção de Abordagem Terapêutica com VIP e TEC
+- [x] Criar estrutura de blog (página de listagem e artigos individuais)
+- [x] Criar 6 artigos de blog (1000-1500 palavras cada)
+- [x] Integrar navegação para blog no menu principal

@@ -21,6 +21,7 @@ export default function Home() {
           <div className="hidden md:flex items-center gap-8">
             <a href="#sobre" className="text-slate-600 hover:text-teal-600 transition">Sobre</a>
             <a href="#abordagem" className="text-slate-600 hover:text-teal-600 transition">Abordagem</a>
+            <a href="/blog" className="text-slate-600 hover:text-teal-600 transition">Blog</a>
             <a href="#faq" className="text-slate-600 hover:text-teal-600 transition">FAQ</a>
             <Button className="bg-teal-600 hover:bg-teal-700">Agendar Consulta</Button>
           </div>
@@ -130,16 +131,47 @@ export default function Home() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-slate-900 mb-12 text-center">Nossa Abordagem Terapêutica</h2>
             
+            {/* VIP */}
+            <div className="bg-white rounded-xl border border-slate-200 p-10 mb-8 shadow-sm">
+              <h3 className="text-2xl font-bold text-teal-600 mb-6">VIP: Validação, Integração e Potencialização</h3>
+              <p className="text-slate-700 mb-4 leading-relaxed">
+                A abordagem VIP é o pilar central de nosso trabalho com adultos superdotados. Ela se baseia em três elementos fundamentais que trabalham juntos para promover transformação e bem-estar.
+              </p>
+              <div className="space-y-4 text-slate-700">
+                <div>
+                  <h4 className="font-bold text-teal-600 mb-2">Validação</h4>
+                  <p>Reconhecemos e validamos sua experiência única como superdotado. Sua intensidade emocional, seu pensamento complexo e sua dificuldade de encaixe social não são deficiências, mas características inerentes à sua natureza. Essa validação é o primeiro passo para a autoaceitação e a mudança.</p>
+                </div>
+                <div>
+                  <h4 className="font-bold text-teal-600 mb-2">Integração</h4>
+                  <p>Trabalhamos para integrar as diferentes partes de si mesmo: sua mente brilhante, seu coração profundo e seu corpo. A integração significa desenvolver uma relação harmoniosa entre cognição, emoção e corpo, permitindo que você funcione como um todo coeso.</p>
+                </div>
+                <div>
+                  <h4 className="font-bold text-teal-600 mb-2">Potencialização</h4>
+                  <p>Ajudamos você a canalizar suas habilidades excepcionais de forma produtiva e significativa. Não se trata apenas de resolver problemas, mas de descobrir como sua superdotação pode ser uma fonte de criação, contribuição e realização pessoal.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* TEC */}
             <div className="bg-white rounded-xl border border-slate-200 p-10 mb-12 shadow-sm">
-              <h3 className="text-2xl font-bold text-teal-600 mb-6">Teoria da Emoção Construída (TEC)</h3>
-              <p className="text-slate-700 mb-6 leading-relaxed">
+              <h3 className="text-2xl font-bold text-teal-600 mb-6">TEC: Teoria da Emoção Construída</h3>
+              <p className="text-slate-700 mb-4 leading-relaxed">
                 Nossa abordagem é fundamentada na Teoria da Emoção Construída (TEC), uma perspectiva neurocientífica que compreende as emoções não como reações automáticas, mas como construções do cérebro baseadas em experiência, contexto e conceitos.
               </p>
-              <p className="text-slate-700 mb-6 leading-relaxed">
+              <p className="text-slate-700 mb-4 leading-relaxed">
                 Para adultos superdotados, isso significa que a intensidade emocional que você experimenta não é um defeito a ser "corrigido", mas uma característica que pode ser melhor compreendida e regulada através da expansão da granularidade emocional.
               </p>
               <p className="text-slate-700 leading-relaxed">
-                Trabalhamos com você para desenvolver uma relação mais clara e consciente com suas emoções, permitindo que você navegue a vida com maior clareza, controle e bem-estar.
+                Trabalhamos com você para desenvolver uma relação mais clara e consciente com suas emoções, permitindo que você navegue a vida com maior clareza, controle e bem-estar. A TEC nos permite trabalhar com a raiz das suas emoções, não apenas com seus sintomas.
+              </p>
+            </div>
+
+            {/* Como VIP e TEC se complementam */}
+            <div className="bg-gradient-to-r from-teal-50 to-blue-50 rounded-xl p-8 border border-teal-200 mb-12">
+              <h3 className="text-2xl font-bold text-slate-900 mb-4">Como VIP e TEC Trabalham Juntas</h3>
+              <p className="text-slate-700 leading-relaxed">
+                A VIP fornece o framework (validação, integração, potencialização), enquanto a TEC fornece os mecanismos neurocientíficos para alcançar esses objetivos. Juntas, elas criam uma abordagem poderosa e completa que honra tanto a sua experiência emocional quanto a realidade biológica do seu cérebro.
               </p>
             </div>
 
@@ -149,7 +181,7 @@ export default function Home() {
                   <span className="text-2xl">🧠</span>
                 </div>
                 <h4 className="font-bold text-slate-900 mb-3">Compreensão Neurobiológica</h4>
-                <p className="text-slate-600 text-sm">Entendemos como seu cérebro processa informações e emoções de forma diferente.</p>
+                <p className="text-slate-600 text-sm">Entendemos como seu cérebro processa informações e emoções de forma diferente através da TEC.</p>
               </Card>
               
               <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
@@ -157,15 +189,15 @@ export default function Home() {
                   <span className="text-2xl">💭</span>
                 </div>
                 <h4 className="font-bold text-slate-900 mb-3">Granularidade Emocional</h4>
-                <p className="text-slate-600 text-sm">Desenvolvemos sua capacidade de identificar, nomear e regular emoções com precisão.</p>
+                <p className="text-slate-600 text-sm">Desenvolvemos sua capacidade de identificar, nomear e regular emoções com precisão através da TEC.</p>
               </Card>
               
               <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
                 <div className="w-12 h-12 rounded-lg bg-teal-100 flex items-center justify-center mb-4">
                   <span className="text-2xl">🎯</span>
                 </div>
-                <h4 className="font-bold text-slate-900 mb-3">Estratégias Práticas</h4>
-                <p className="text-slate-600 text-sm">Ferramentas concretas para gerenciar sobrecarga e otimizar seu potencial.</p>
+                <h4 className="font-bold text-slate-900 mb-3">Potencialização Integral</h4>
+                <p className="text-slate-600 text-sm">Ferramentas concretas para gerenciar sobrecarga e otimizar seu potencial através da VIP.</p>
               </Card>
             </div>
           </div>
