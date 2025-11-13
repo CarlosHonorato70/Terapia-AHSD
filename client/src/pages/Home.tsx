@@ -229,6 +229,96 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Depoimentos */}
+      <section className="py-20 md:py-32 bg-gradient-to-r from-teal-50 to-blue-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-4xl font-bold text-slate-900 mb-4 text-center">Histórias de Transformação</h2>
+            <p className="text-center text-slate-600 mb-12 text-lg">Veja como a terapia VIP+TEC transformou a vida de adultos superdotados</p>
+            
+            <div className="grid md:grid-cols-3 gap-8">
+              <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="text-2xl">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                  "Passei anos me sentindo quebrado e inadequado. Ao compreender minha superdotação através da abordagem VIP+TEC, tudo mudou. Agora vejo minha intensidade emocional como um presente, não uma maldição. A terapia me deu ferramentas reais para viver plenamente."
+                </p>
+                <div className="text-sm text-slate-600">
+                  <p className="font-semibold">Paciente A</p>
+                  <p>Profissional criativo, 34 anos</p>
+                </div>
+              </Card>
+
+              <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="text-2xl">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                  "Meus relacionamentos melhoraram drasticamente. Aprendi a comunicar minha profundidade sem alienar as pessoas. A TEC me ajudou a compreender por que sentia tudo tão intensamente. Finalmente me sinto compreendido e validado."
+                </p>
+                <div className="text-sm text-slate-600">
+                  <p className="font-semibold">Paciente B</p>
+                  <p>Educadora, 41 anos</p>
+                </div>
+              </Card>
+
+              <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="text-2xl">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                  "A ansiedade que carregava há anos diminuiu significativamente. Através do vínculo terapêutico e da compreensão de como minhas emoções são construídas, encontrei paz. Recomendo para qualquer superdotado que se sinta perdido."
+                </p>
+                <div className="text-sm text-slate-600">
+                  <p className="font-semibold">Paciente C</p>
+                  <p>Pesquisador, 38 anos</p>
+                </div>
+              </Card>
+
+              <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="text-2xl">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                  "Finalmente encontrei alguém que compreende minha forma de pensar e sentir. A abordagem VIP+TEC não apenas resolveu meus problemas, mas me ajudou a abraçar quem realmente sou. Sinto-me mais autêntico e confiante."
+                </p>
+                <div className="text-sm text-slate-600">
+                  <p className="font-semibold">Paciente D</p>
+                  <p>Analista de sistemas, 36 anos</p>
+                </div>
+              </Card>
+
+              <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="text-2xl">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                  "Minha produtividade aumentou porque aprendi a trabalhar com minha mente, não contra ela. A TEC me mostrou que minha intensidade é um recurso quando bem compreendida. Estou criando mais do que nunca."
+                </p>
+                <div className="text-sm text-slate-600">
+                  <p className="font-semibold">Paciente E</p>
+                  <p>Artista e designer, 43 anos</p>
+                </div>
+              </Card>
+
+              <Card className="p-8 border-slate-200 bg-white hover:shadow-lg transition">
+                <div className="flex items-center gap-2 mb-4">
+                  <span className="text-2xl">⭐⭐⭐⭐⭐</span>
+                </div>
+                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                  "Após anos de sentir-me isolado e incompreendido, a terapia me conectou a uma compreensão profunda de mim mesmo. O vínculo com o terapeuta foi transformador. Agora vejo minha superdotação como meu maior ativo."
+                </p>
+                <div className="text-sm text-slate-600">
+                  <p className="font-semibold">Paciente F</p>
+                  <p>Consultor estratégico, 39 anos</p>
+                </div>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section id="faq" className="py-20 md:py-32 bg-gradient-to-br from-slate-50 to-white">
         <div className="container mx-auto px-4">
