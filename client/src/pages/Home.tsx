@@ -250,6 +250,22 @@ export default function Home() {
                   a: "Cada pessoa é única. Alguns notam mudanças em poucas semanas, outros precisam de mais tempo. O importante é começar o processo de autocompreensão e desenvolvimento de ferramentas."
                 },
                 {
+                  q: "O que é a abordagem VIP?",
+                  a: "VIP significa Vínculo, Imagem e Palavra. É uma abordagem que estabelece relação terapêutica sólida, trabalha com as imagens mentais sobre si mesmo, e utiliza a fala para transformar sua experiência."
+                },
+                {
+                  q: "Como a TEC funciona na terapia?",
+                  a: "A TEC (Teoria da Emoção Construída) nos ajuda a compreender que as emoções não são automáticas, mas construções do cérebro. Para superdotados, a intensidade emocional pode ser compreendida e regulada."
+                },
+                {
+                  q: "Como VIP e TEC trabalham juntas?",
+                  a: "A VIP fornece o framework relacional enquanto a TEC fornece os mecanismos neurocientíficos. Juntas, criam uma abordagem completa que honra sua experiência emocional e a realidade biológica do seu cérebro."
+                },
+                {
+                  q: "Como funciona a intensidade emocional?",
+                  a: "Adultos superdotados experimentam emoções em uma escala expandida. Isso não é um defeito, mas uma característica. Você aprende a compreender e trabalhar com essa intensidade de forma construtiva."
+                },
+                {
                   q: "Qual é o formato das sessões?",
                   a: "Oferecemos sessões individuais, presenciais ou online, com duração de 50 minutos. O número de sessões depende de suas necessidades e objetivos."
                 },
