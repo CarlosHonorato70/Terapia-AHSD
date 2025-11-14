@@ -20,3 +20,4 @@
 - [x] Criar 6 artigos de blog (1000-1500 palavras cada)
 - [x] Integrar navegação para blog no menu principal
 - [x] Adicionar seção de depoimentos anônimos com exemplos de sucesso da terapia VIP+TEC
+- [x] Otimizar site para SEO com meta tags, schema markup e palavras-chave

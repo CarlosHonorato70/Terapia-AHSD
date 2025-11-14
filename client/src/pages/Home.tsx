@@ -29,12 +29,12 @@ export default function Home() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden">
+      <section id="hero" className="relative py-20 md:py-32 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-teal-500/5 via-transparent to-blue-500/5"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-5xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">
-              Terapia Especializada para Mentes Brilhantes
+              Terapia Especializada para Adultos Superdotados (AHSD)
             </h1>
             <p className="text-xl text-slate-600 mb-8 leading-relaxed">
               Você sente demais, pensa demais e nunca se encaixou? Você não está sozinho. Oferecemos terapia especializada para adultos superdotados, baseada em uma abordagem integrativa que compreende a intensidade e a complexidade da sua mente.
@@ -125,8 +125,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Abordagem Terapêutica */}
-      <section id="abordagem" className="py-20 md:py-32 bg-gradient-to-br from-slate-50 to-white">
+      {/* Nossa Abordagem Terapêutica */}
+      <section id="abordagem" className="py-20 md:py-32 bg-gradient-to-br from-blue-50 to-teal-50">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-slate-900 mb-12 text-center">Nossa Abordagem Terapêutica</h2>
@@ -204,11 +204,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Benefícios */}
-      <section className="py-20 md:py-32 bg-white">
+      {/* O que é Superdotação */}
+      <section id="sobre" className="py-20 md:py-32 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-bold text-slate-900 mb-12 text-center">Benefícios da Terapia</h2>
+            <h2 className="text-4xl font-bold text-slate-900 mb-12 text-center">O que é Superdotação em Adultos?</h2>
             
             <div className="grid md:grid-cols-2 gap-8">
               {[
@@ -229,8 +229,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Depoimentos */}
-      <section className="py-20 md:py-32 bg-gradient-to-r from-teal-50 to-blue-50">
+      {/* Benefícios */}
+      <section id="beneficios" className="py-20 md:py-32 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-slate-900 mb-4 text-center">Histórias de Transformação</h2>
@@ -384,8 +384,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Final */}
-      <section className="py-20 md:py-32 bg-gradient-to-r from-teal-600 to-teal-700">
+      {/* Depoimentos */}
+      <section id="depoimentos" className="py-20 md:py-32 bg-gradient-to-r from-teal-50 to-blue-50">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center text-white">
             <h2 className="text-4xl font-bold mb-6">Pronto para Começar Sua Jornada?</h2>
