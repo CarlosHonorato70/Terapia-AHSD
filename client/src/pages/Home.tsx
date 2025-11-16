@@ -421,9 +421,10 @@ export default function Home() {
               <div>
                 <h4 className="font-bold text-white mb-4">Links Rápidos</h4>
                 <ul className="space-y-2 text-sm">
-                  <li><a href="#sobre" className="hover:text-white transition">Sobre</a></li>
-                  <li><a href="#abordagem" className="hover:text-white transition">Abordagem</a></li>
-                  <li><a href="#faq" className="hover:text-white transition">FAQ</a></li>
+                  <li><a href="#sobre" className="hover:text-teal-400 transition">Sobre</a></li>
+                  <li><a href="#abordagem" className="hover:text-teal-400 transition">Abordagem</a></li>
+                  <li><a href="/blog" className="hover:text-teal-400 transition">Blog</a></li>
+                  <li><a href="/privacy-policy" className="hover:text-teal-400 transition">Política de Privacidade</a></li>
                 </ul>
               </div>
               <div>

@@ -155,6 +155,7 @@ export default function Blog() {
                   <li><Link href="/#sobre"><a className="hover:text-white transition">Sobre</a></Link></li>
                   <li><Link href="/#abordagem"><a className="hover:text-white transition">Abordagem</a></Link></li>
                   <li><Link href="/blog"><a className="hover:text-white transition">Blog</a></Link></li>
+                  <li><Link href="/privacy-policy"><a className="hover:text-white transition">Política de Privacidade</a></Link></li>
                 </ul>
               </div>
               <div>
