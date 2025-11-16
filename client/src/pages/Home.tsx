@@ -384,8 +384,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Depoimentos */}
-      <section id="depoimentos" className="py-20 md:py-32 bg-gradient-to-r from-teal-50 to-blue-50">
+      {/* CTA Final */}
+      <section className="py-20 md:py-32 bg-gradient-to-r from-teal-600 to-teal-700">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center text-white">
             <h2 className="text-4xl font-bold mb-6">Pronto para Começar Sua Jornada?</h2>
