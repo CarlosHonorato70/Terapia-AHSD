@@ -425,6 +425,7 @@ export default function Home() {
                   <li><a href="#abordagem" className="hover:text-teal-400 transition">Abordagem</a></li>
                   <li><a href="/blog" className="hover:text-teal-400 transition">Blog</a></li>
                   <li><a href="/privacy-policy" className="hover:text-teal-400 transition">Política de Privacidade</a></li>
+                  <li><a href="/terms-of-service" className="hover:text-teal-400 transition">Termos de Serviço</a></li>
                 </ul>
               </div>
               <div>
