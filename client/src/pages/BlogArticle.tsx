@@ -191,7 +191,7 @@ export default function BlogArticle() {
               </div>
             </div>
             <div className="border-t border-slate-700 pt-8 text-center text-sm">
-              <p>&copy; 2024 AHSD Terapia. Todos os direitos reservados.</p>
+              <p>&copy; 2025 AHSD Terapia. Todos os direitos reservados.</p>
             </div>
           </div>
         </div>
