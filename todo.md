@@ -23,3 +23,4 @@
 - [x] Otimizar site para SEO com meta tags, schema markup e palavras-chave
 - [x] Criar página de Política de Privacidade com conformidade LGPD
 - [x] Criar página de Termos de Serviço com políticas de cancelamento e reembolso
+- [ ] Integrar Google Analytics para rastrear visitantes e conversões
